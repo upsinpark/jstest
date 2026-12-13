@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastAttempt": "2026-12-12T10:06:52.510Z",
-  "lastSuccess": "2026-12-12T10:06:52.510Z",
+  "lastAttempt": "2026-12-13T07:58:03.325Z",
+  "lastSuccess": "2026-12-13T07:58:03.325Z",
   "status": "success",
   "message": "클라우드 수집 성공",
   "jobs": [
@@ -29,7 +29,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2918,
@@ -55,7 +55,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2917,
@@ -81,7 +81,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2916,
@@ -107,7 +107,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2915,
@@ -133,7 +133,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2914,
@@ -153,7 +153,7 @@
       "payOptions": [],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2913,
@@ -179,7 +179,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2912,
@@ -205,7 +205,7 @@
       ],
       "selectedRole": "▶채용분야 :기전주임(1명)",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2911,
@@ -232,7 +232,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-10T08:17:41.819Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2910,
@@ -258,7 +258,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2909,
@@ -284,7 +284,7 @@
       ],
       "selectedRole": "1. 채용분야 : 시설주임",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2908,
@@ -310,7 +310,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2907,
@@ -336,7 +336,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2906,
@@ -362,7 +362,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2905,
@@ -388,7 +388,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2902,
@@ -415,7 +415,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-09T04:07:19.484Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2901,
@@ -441,7 +441,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2899,
@@ -467,7 +467,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2898,
@@ -494,7 +494,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-07T01:12:42.047Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2897,
@@ -514,7 +514,7 @@
       "payOptions": [],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2896,
@@ -540,7 +540,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2895,
@@ -566,7 +566,7 @@
       ],
       "selectedRole": "2) 채용분야 : 관리과장",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2894,
@@ -592,7 +592,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2893,
@@ -619,7 +619,7 @@
       "selectedRole": "1. 채용분야 : 시설과장",
       "multiRole": false,
       "lastVerified": "2026-12-09T04:07:19.484Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2892,
@@ -646,7 +646,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-07T01:12:42.047Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2891,
@@ -673,7 +673,7 @@
       "selectedRole": "2. 직책 및 인원 : 시설주임 - 1명",
       "multiRole": false,
       "lastVerified": "2026-12-03T20:11:25.879Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2890,
@@ -682,7 +682,7 @@
       "households": 487,
       "company": "【상일종합관리】",
       "address": "동구 메디밸리로 35",
-      "status": "채용중",
+      "status": "마감",
       "salary": 335,
       "salaryLine": "335만원 / 수당 별도",
       "shift": "격일",
@@ -699,7 +699,8 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-12T10:06:52.510Z",
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2889,
@@ -726,7 +727,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-09T04:07:19.484Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2888,
@@ -752,7 +753,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2887,
@@ -773,7 +774,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-01T08:58:24.546Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2886,
@@ -800,7 +801,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-01T08:58:24.546Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2882,
@@ -827,7 +828,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-11T09:43:44.657Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2881,
@@ -853,7 +854,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2880,
@@ -879,7 +880,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2879,
@@ -906,7 +907,7 @@
       "selectedRole": "▶ 채용분야 : 설비계장(1명)",
       "multiRole": false,
       "lastVerified": "2026-12-03T20:11:25.879Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2878,
@@ -933,7 +934,7 @@
       "selectedRole": "2. 직책 및 인원 : 시설주임 - 1명",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2877,
@@ -960,7 +961,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2876,
@@ -987,7 +988,7 @@
       "selectedRole": "(이력서 상단 [단지명, 채용분야] 기재 必)",
       "multiRole": false,
       "lastVerified": "2026-12-02T15:38:10.160Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2875,
@@ -1014,7 +1015,7 @@
       "selectedRole": "1. 채용분야 : 기전주임",
       "multiRole": false,
       "lastVerified": "2026-11-26T02:12:30.347Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2874,
@@ -1041,7 +1042,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-08T06:27:29.253Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2873,
@@ -1068,7 +1069,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2871,
@@ -1095,7 +1096,7 @@
       "selectedRole": "채용분야 : 시설주임(1명)",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2870,
@@ -1122,7 +1123,7 @@
       "selectedRole": "1. 채용분야  :  시설책임",
       "multiRole": false,
       "lastVerified": "2026-11-29T00:36:49.461Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2869,
@@ -1159,7 +1160,7 @@
       "selectedRole": "",
       "multiRole": true,
       "lastVerified": "2026-11-25T03:02:42.080Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2868,
@@ -1186,7 +1187,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-07T01:12:42.047Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2867,
@@ -1213,7 +1214,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-26T02:12:30.347Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2866,
@@ -1240,7 +1241,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-27T02:10:52.312Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2863,
@@ -1267,7 +1268,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-27T02:10:52.312Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2862,
@@ -1294,7 +1295,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-24T04:26:03.515Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2860,
@@ -1321,7 +1322,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-26T02:12:30.347Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2859,
@@ -1348,7 +1349,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-25T03:02:42.080Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2858,
@@ -1375,7 +1376,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-24T04:26:03.515Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2857,
@@ -1402,7 +1403,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-26T02:12:30.347Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2856,
@@ -1429,7 +1430,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2855,
@@ -1455,7 +1456,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2854,
@@ -1481,7 +1482,7 @@
       ],
       "selectedRole": "1. 채용분야 :  시설주임(기전주임)",
       "multiRole": false,
-      "lastVerified": "2026-12-12T10:06:52.510Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2853,
@@ -1508,7 +1509,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-23T00:18:32.387Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2852,
@@ -1540,7 +1541,7 @@
       "selectedRole": "",
       "multiRole": true,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2851,
@@ -1567,7 +1568,7 @@
       "selectedRole": "1. 채용분야 :  설비책임(영선계장)",
       "multiRole": false,
       "lastVerified": "2026-11-24T04:26:03.515Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2850,
@@ -1594,7 +1595,7 @@
       "selectedRole": "1. 채용분야 : 시설주임 (전기1명)",
       "multiRole": false,
       "lastVerified": "2026-11-25T03:02:42.080Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2849,
@@ -1621,7 +1622,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-01T08:58:24.546Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2848,
@@ -1648,7 +1649,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-25T03:02:42.080Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2847,
@@ -1675,7 +1676,7 @@
       "selectedRole": "2. 직책 및 인원 : 시설기사 – 00명",
       "multiRole": false,
       "lastVerified": "2026-11-20T01:16:04.323Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2846,
@@ -1696,7 +1697,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2845,
@@ -1728,7 +1729,7 @@
       "selectedRole": "",
       "multiRole": true,
       "lastVerified": "2026-11-23T00:18:32.387Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2844,
@@ -1755,7 +1756,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2843,
@@ -1782,7 +1783,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-19T01:12:54.885Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2842,
@@ -1809,7 +1810,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-19T01:12:54.885Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2841,
@@ -1836,7 +1837,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2840,
@@ -1863,7 +1864,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-02T15:38:10.160Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2839,
@@ -1890,7 +1891,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-17T02:29:17.763Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2837,
@@ -1917,7 +1918,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-19T01:12:54.885Z",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2836,
@@ -1934,7 +1935,7 @@
       "experience": "2) 아파트 경력자 우대",
       "workTime": "3) 24시간 격일제 교대근무\n(09:00 ~ 익일 09:00 까지 /  휴게시간 주간 2.5시간, 야간 2.5시간)",
       "sourceDetails": "강창1차삼산타운\n시설주임 모집합니다.\n1. 아파트명 : 강창1차삼산타운 (721세대)\n2. 직책 및 인원 : 시설기사  1명\n3. 지원조건\n1) 관련 업무 자격증 보유자 우대\n2) 아파트 경력자 우대\n4. 급여 및 근무\n1) 시설기사 월 급여 : 3,433,780원 (기타수당 별도)\n2) 연차, 퇴직금 별도\n3) 24시간 격일제 교대근무\n(09:00 ~ 익일 09:00 까지 /  휴게시간 주간 2.5시간, 야간 2.5시간)\n7. 기타 사항\n2) 허위 사실이 확인될 경우 채용 후라도 무효 처리합니다.\n4) 소방 보조 선임 자격자 우대.\n(주)맨투맨",
-      "lastVerified": "2026-12-12T10:06:52.510Z",
+      "lastVerified": "2026-12-13T07:58:03.325Z",
       "payOptions": [
         {
           "description": "1) 시설기사 월 급여 : 3,433,780원 (기타수당 별도)",
@@ -1975,7 +1976,7 @@
       ],
       "multiRole": true,
       "selectedRole": "3. 채용분야 : 기전기사 1명",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2834,
@@ -2002,7 +2003,7 @@
       ],
       "multiRole": false,
       "selectedRole": "1. 채용분야 :  시설주임",
-      "statusCheckedAt": "2026-12-12T10:06:52.510Z"
+      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
     },
     {
       "id": 2833,
@@ -2184,7 +2185,7 @@
       "experience": "3. 자격요건   : 관련업계 유경험자 우대, 전기보조, 소방보조 선임 가능한 자",
       "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2827",
       "status": "채용중",
-      "lastVerified": "2026-12-12T10:06:52.510Z",
+      "lastVerified": "2026-12-13T07:58:03.325Z",
       "sourceDetails": "▣ 범어자이 기전구임 구인(대구 달서구 소재, 아파트 399세대(오피스텔 52세대))\n▶ 기전주임\n1. 채용인원   : 1명\n2. 근무시간   : 격일제 교대근무, 09:00~익일09:00(휴게  주간2시간, 야간3시간)\n3. 자격요건   : 관련업계 유경험자 우대, 전기보조, 소방보조 선임 가능한 자\n4. 월급여     : 337만원 (식대별도 / 연차, 퇴직금 별도)\n※문의사항은 메일로부탁드립니다.\n▶ 기타사항\n채용결정일로부터 14일 이내 반환청구가 가능하며, 별도의 반환요청이\n없는 경우 채용결정일로부터 30일 경과후 자체 폐기함.",
       "payOptions": [
         {
