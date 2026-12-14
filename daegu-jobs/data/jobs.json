@@ -1,10 +1,238 @@
 {
   "schemaVersion": 1,
-  "lastAttempt": "2026-12-13T07:58:03.325Z",
-  "lastSuccess": "2026-12-13T07:58:03.325Z",
+  "lastAttempt": "2026-12-14T08:36:02.030Z",
+  "lastSuccess": "2026-12-14T08:36:02.030Z",
   "status": "success",
   "message": "클라우드 수집 성공",
   "jobs": [
+    {
+      "id": 2929,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2929",
+      "name": "다사역삼정그린코아더베스트",
+      "households": 464,
+      "company": "(주)맨투맨",
+      "address": "달성군 다사읍 매곡로14길 8",
+      "status": "채용중",
+      "salary": 327,
+      "salaryLine": "327만원 / 수당 별도",
+      "shift": "격일",
+      "required": "- 소방보조선임가능자",
+      "experience": "- 아파트 및 관련업무 유경험자",
+      "workTime": "3) 근무시간 : 24시간 격일제 교대근무",
+      "sourceDetails": "다사역삼정그린코아더베스트\n시설주임 모집\n1) 근무지 : 다사역삼정그린코아더베스트\n2) 채용분야 : 시설주임_1명\n3) 근무시간 : 24시간 격일제 교대근무\n4) 월급여 : 3,273,000원 (2027년 급여)\n-  소방보조수당, 주민운동시설 수당, 검침수당 - 15만원 별도\n-  퇴직금, 연차수당 별도 지급\n5) 자격 및 우대사항 :\n- 소방보조선임가능자\n- 전기기능사 우대\n- 아파트 및 관련업무 유경험자\n7) 기타사항\n(주)맨투맨",
+      "payOptions": [
+        {
+          "description": "4) 월급여 : 3,273,000원 (2027년 급여)",
+          "salary": 327,
+          "role": "2) 채용분야 : 시설주임_1명"
+        }
+      ],
+      "selectedRole": "2) 채용분야 : 시설주임_1명",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
+    {
+      "id": 2928,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2928",
+      "name": "동우/취업지원센터",
+      "households": 1000,
+      "company": "♣동우씨엠(주)",
+      "address": "수성구 용학로 336",
+      "status": "채용중",
+      "salary": 336,
+      "salaryLine": "336만원 / 수당 별도",
+      "shift": "격일",
+      "required": "- 소방안전관리자 보조자 선임 가능자",
+      "experience": "- 아파트 및 관련업무 유경험자 우대",
+      "workTime": "2. 근무시간 : 24시간 격일제 근무 (09:00~익일 09:00)\n휴게시간 (주간 2시간, 야간 4시간)",
+      "sourceDetails": "아파트명 : 범물하이츠 (1,000세대)\n주소 : 대구 수성구 용학로 336\n1. 채용분야 : 시설주임(기전기사) 구인\n2. 근무시간 : 24시간 격일제 근무 (09:00~익일 09:00)\n휴게시간 (주간 2시간, 야간 4시간)\n3. 자격요건 :\n- 소방안전관리자 보조자 선임 가능자\n- 아파트 및 관련업무 유경험자 우대\n4. 월 급여 : 3,368,890원\n-검침수당 50,000원, 명절/휴가비 별도\n-연차수당, 퇴직금 별도 (1년이상 근무시)\n* 3개월 근무 후 근무 평가에 따라 계약 연장 가능\n- 고용24 지원\n8. 단지소개 및 특기사항\n- 개별난방전환 아파트임\n- 허위사실 기재시 채용후라도 취소함.",
+      "payOptions": [
+        {
+          "description": "4. 월 급여 : 3,368,890원",
+          "salary": 336,
+          "role": "1. 채용분야 : 시설주임(기전기사) 구인"
+        }
+      ],
+      "selectedRole": "1. 채용분야 : 시설주임(기전기사) 구인",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
+    {
+      "id": 2926,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2926",
+      "name": "수목원호정포레스트",
+      "households": 1124,
+      "company": "대흥종합관리(주)",
+      "address": "달서구 갈밭남로 17",
+      "status": "채용중",
+      "salary": null,
+      "salaryLine": "급여 미확인",
+      "shift": "격일",
+      "required": "1. 모집 직종 : 시설주임 <소방안전관리자 보조선임 가능자>",
+      "experience": "경력",
+      "workTime": "7. 근무 형태 : 24시간 격일제  2인 1조 근무﻿(휴게 시간 주간 2, 야간 4시간)",
+      "sourceDetails": "1. 모집 직종 : 시설주임 <소방안전관리자 보조선임 가능자>\n5. 시설 주임 업무 : 시설 업무 전반\n6. 총 지급액 : 355만원 ( 각종 수당 포함)\n7. 근무 형태 : 24시간 격일제  2인 1조 근무﻿(휴게 시간 주간 2, 야간 4시간)\n8. 기타:  O 난방방식 : 지역난방",
+      "payOptions": [],
+      "selectedRole": "",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
+    {
+      "id": 2925,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2925",
+      "name": "힐스테이트서대구역센트럴",
+      "households": 762,
+      "company": "나라솔루션(주)",
+      "address": "서구 달서천로53길 6",
+      "status": "채용중",
+      "salary": 342,
+      "salaryLine": "342만원 / 수당 포함",
+      "shift": "격일",
+      "required": "",
+      "experience": "무관",
+      "workTime": "2. 근무시간 : 24시간 격일제 교대근무,08:30~익일 08:30 (휴게 주간2시간,야간 3시간30분)",
+      "sourceDetails": "나라솔루션(주) 관리사무소 직원 구인공고!!\n▣ 힐스테이트서대구역센트럴\n▶ 기전주임 (27년 1월 1일부터 근무)\n1. 채용인원 : 1명\n2. 근무시간 : 24시간 격일제 교대근무,08:30~익일 08:30 (휴게 주간2시간,야간 3시간30분)\n3. 자격요건 : 관련자격증 소지자 및 경험자 우대\n4. 월급여 : 342만원 (각종 수당 포함 / 연차, 퇴직금 별도)\n※문의사항은 메일로부탁드립니다.\n▷ 기타사항\n채용결정일로부터 14일 이내 반환청구가 가능하며, 별도의 반환요청이\n없는 경우 채용결정일로부터 30일 경과후 자체 폐기함.",
+      "payOptions": [
+        {
+          "description": "4. 월급여 : 342만원 (각종 수당 포함 / 연차, 퇴직금 별도)",
+          "salary": 342,
+          "role": ""
+        }
+      ],
+      "selectedRole": "",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
+    {
+      "id": 2924,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2924",
+      "name": "혁신천년나무6단지",
+      "households": 1028,
+      "company": "대주주택관리",
+      "address": "동구 과학로 23",
+      "status": "채용중",
+      "salary": 333,
+      "salaryLine": "333만원 / 수당 일부 포함·일부 별도",
+      "shift": "격일",
+      "required": "",
+      "experience": "3. 자격요건 : 아파트 근무경력자 우대",
+      "workTime": "2. 근무시간 : 격일근무(2인 근무)",
+      "sourceDetails": "근무처 : 혁신천년나무6단지 1028세대 지역난방 - 대주관리\n주  소 : 대구시 동구 과학로 23\n1. 채용분야 : 기전기사\n2. 근무시간 : 격일근무(2인 근무)\n3. 자격요건 : 아파트 근무경력자 우대\n4.  월급여 : 333만원 (기타수당 포함)\n-연차,퇴직금,상여금 별도\n-허위사실 기재시 입사취소\n7. 문의 : 627-7716",
+      "payOptions": [
+        {
+          "description": "4.  월급여 : 333만원 (기타수당 포함)",
+          "salary": 333,
+          "role": "1. 채용분야 : 기전기사"
+        }
+      ],
+      "selectedRole": "1. 채용분야 : 기전기사",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
+    {
+      "id": 2923,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2923",
+      "name": "하양청구타운",
+      "households": 546,
+      "company": "자치관리",
+      "address": "경산시 하양읍 하양로 33길 6",
+      "status": "채용중",
+      "salary": 323,
+      "salaryLine": "323만원 / 수당 일부 포함·일부 별도",
+      "shift": "미확인",
+      "required": "가. 소방안전관리 보조 선임 가능자",
+      "experience": "- 합격(채용)후라도 제출된 서류나 경력 등이 허위일 경우 입사를 취소합니다.",
+      "workTime": "2. 근무시간 : 24시간 교대근무 (휴게시간 주간4시간, 야간3시간)",
+      "sourceDetails": "1. 채용분야 : 기전주임 1명\n2. 근무시간 : 24시간 교대근무 (휴게시간 주간4시간, 야간3시간)\n3. 자격요건\n가. 소방안전관리 보조 선임 가능자\n나. 나이 : 무관\n4. 월 급여 : 3,231,570원(소방보조수당포함, 검침수당, 연차수당, 퇴직금, 명절보너스 별도)\n8. 면접일시 : 2026년 12월 22일(화) 시간은 추후 통보\n9. 2027년 1월 01일부터 근무가능자\n10. 기타사항",
+      "payOptions": [
+        {
+          "description": "4. 월 급여 : 3,231,570원(소방보조수당포함, 검침수당, 연차수당, 퇴직금, 명절보너스 별도)",
+          "salary": 323,
+          "role": "1. 채용분야 : 기전주임 1명"
+        }
+      ],
+      "selectedRole": "1. 채용분야 : 기전주임 1명",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
+    {
+      "id": 2922,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2922",
+      "name": "범어에일린의뜰",
+      "households": 719,
+      "company": "【상일종합관리】",
+      "address": "수성구 청솔로 14길 15",
+      "status": "채용중",
+      "salary": 340,
+      "salaryLine": "340만원 / 수당 별도",
+      "shift": "주당비",
+      "required": "",
+      "experience": "아파트 근무 경력자 및 관련 자격증 보유자를 우대합니다. / * 아파트 및 건물 관련 업무 경력자 우대",
+      "workTime": "* 근무형태 : 3교대(주, 야, 비) // 토,일 (주간근무시 휴무)\n주간:09시~18시\n야간:09시~익일09시\n비번:휴무\n* 휴게시간 : 주간 2시간 야간 1시간",
+      "sourceDetails": "(주)상일종합관리 「범어에일린의뜰」시설주임 모집\n범어에일린의뜰에서 함께 근무하실 시설주임 (1명)을 모집합니다.\n아파트 근무 경력자 및 관련 자격증 보유자를 우대합니다.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n■ 모집분야\n시설주임 1명\n■ 근무조건\n* 급여 : 월 340만원\n(※ 연차수당·퇴직금 별도 / 2027년 임금인상예정 / 명절, 휴가비 별도 / 매월 검침비, 커뮤니티관리수당 별도)\n* 근무형태 : 3교대(주, 야, 비) // 토,일 (주간근무시 휴무)\n주간:09시~18시\n야간:09시~익일09시\n비번:휴무\n* 휴게시간 : 주간 2시간 야간 1시간\n■ 우대사항\n* 아파트 및 건물 관련 업무 경력자 우대\n* 성실하고 책임감 있게 장기근무 가능하신 분\n■ 지원방법\n* 「범어에일린의뜰 / 시설주임 지원」 을 기재해 주세요.\n■ 채용안내\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n(주)상일종합관리와 함께할 성실하고 책임감 있는 인재를 기다립니다.",
+      "payOptions": [
+        {
+          "description": "* 급여 : 월 340만원",
+          "salary": 340,
+          "role": ""
+        }
+      ],
+      "selectedRole": "",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
+    {
+      "id": 2921,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2921",
+      "name": "호반베르디움더클래스",
+      "households": 887,
+      "company": "【상일종합관리】",
+      "address": "달성군 테크노대로5길 80",
+      "status": "채용중",
+      "salary": 275,
+      "salaryLine": "275만원",
+      "shift": "미확인",
+      "required": "",
+      "experience": "아파트 근무 경력자 및 관련 자격증 보유자를 우대합니다. / * 아파트 및 공동주택 관련 업무 경력자 우대",
+      "workTime": "* 근무형태 : 주간근무\n* 휴게시간 : 1시간",
+      "sourceDetails": "(주)상일종합관리 「호반베르디움더클래스」 기사 모집\n호반베르디움더클래스에서 함께 근무하실 기사 (1명)을 모집합니다.\n아파트 근무 경력자 및 관련 자격증 보유자를 우대합니다.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n■ 모집분야\n기사 1명\n■ 근무조건\n* 26년 급여 : 월 275만원 ※ 연차수당·퇴직금 별도(1년 이상 근무시) /\n명절 및 하계 휴가비 기본급의 15% / 27년 임금 인상 예정\n* 3개월 근무 후 근무평가에 따라 계약 연장 가능합니다.\n* 근무형태 : 주간근무\n* 휴게시간 : 1시간\n■ 우대사항\n* 아파트 및 공동주택 관련 업무 경력자 우대\n* 성실하고 책임감 있게 장기근무 가능하신 분\n*  관련직책 자격증 보유자\n■ 지원방법\n* 「호반베르디움더클래스 / 기사 지원」 을 기재해 주세요.\n■ 채용안내\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n(주)상일종합관리와 함께할 성실하고 책임감 있는 인재를 기다립니다.",
+      "payOptions": [
+        {
+          "description": "* 26년 급여 : 월 275만원 ※ 연차수당·퇴직금 별도(1년 이상 근무시) /",
+          "salary": 275,
+          "role": ""
+        }
+      ],
+      "selectedRole": "",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
+    {
+      "id": 2920,
+      "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2920",
+      "name": "힐스테이트데시앙 도남3단지",
+      "households": 556,
+      "company": "(주)맨투맨",
+      "address": "북구 도남중앙로7길 7",
+      "status": "채용중",
+      "salary": 356,
+      "salaryLine": "356만원",
+      "shift": "격일",
+      "required": "",
+      "experience": "1) 아파트 경력자 우대",
+      "workTime": "3) 24시간 격일 근무 [09:00 ~ 익일09시] (주간휴게 2시간, 야간휴게 3시간)",
+      "sourceDetails": "힐스테이트데시앙 도남3단지\n시설주임 모집합니다.\n1. 아파트명 : 힐스테이트데시앙 도남3단지 (556세대)\n2. 주소 : 대구광역시 북구 도남중앙로7길 7(국우동)\n3. 직책 및 인원 : 시설주임 - 1명\n4. 지원조건\n1) 아파트 경력자 우대\n2) 소방보조선임 가능자 우대\n3) 업무 관련 자격증 보유자 우대\n5. 급여 및 근무\n1) 급여 : 3,566,650원\n2) 연차, 퇴직금 별도\n3) 24시간 격일 근무 [09:00 ~ 익일09시] (주간휴게 2시간, 야간휴게 3시간)\n\"힐스테이트데시앙 도남3단지 시설주임 지원\" 꼭 기재하여 주시기 바랍니다.\n8. 기타 사항\n2) 허위 사실이 확인될 경우 채용 후라도 무효 처리합니다.\n(주)맨투맨",
+      "payOptions": [
+        {
+          "description": "1) 급여 : 3,566,650원",
+          "salary": 356,
+          "role": "3. 직책 및 인원 : 시설주임 - 1명"
+        }
+      ],
+      "selectedRole": "3. 직책 및 인원 : 시설주임 - 1명",
+      "multiRole": false,
+      "lastVerified": "2026-12-14T08:36:02.030Z"
+    },
     {
       "id": 2919,
       "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2919",
@@ -29,7 +257,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2918,
@@ -55,7 +283,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2917,
@@ -81,7 +309,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2916,
@@ -107,7 +335,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2915,
@@ -123,17 +351,17 @@
       "required": "",
       "experience": "아파트 근무 경력자 및 관련 자격증 보유자를 우대합니다. / * 아파트 및 공동주택 관련 업무 경력자 우대",
       "workTime": "* 근무형태 : 24시간 격일제\n* 휴게시간 : 주간 2시간 야간 4시간",
-      "sourceDetails": "(주)상일종합관리 「수성레이크우방아이유쉘」 기전주임 모집\n수성레이크우방아이유쉘에서 함께 근무하실 기전주임 (1명)을 모집합니다.\n아파트 근무 경력자 및 관련 자격증 보유자를 우대합니다.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n■ 모집분야\n기전주임 1명\n■ 근무조건\n* 26년 급여 : 월 336만원 (※ 연차수당·퇴직금 별도) / 27년 임금 인상 예정\n* 근무형태 : 24시간 격일제\n* 휴게시간 : 주간 2시간 야간 4시간\n■ 우대사항\n* 아파트 및 공동주택 관련 업무 경력자 우대\n* 성실하고 책임감 있게 장기근무 가능하신 분\n■ 지원방법\n* 「수성레이크우방아이유쉘 / 기전주임 지원」 을 기재해 주세요.\n■ 채용안내\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n(주)상일종합관리와 함께할 성실하고 책임감 있는 인재를 기다립니다.",
+      "sourceDetails": "(주)상일종합관리 「수성레이크우방아이유쉘」 기전주임 모집\n수성레이크우방아이유쉘에서 함께 근무하실 기전주임 (1명)을 모집합니다.\n아파트 근무 경력자 및 관련 자격증 보유자를 우대합니다.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n■ 모집분야\n기전주임 1명\n■ 근무조건\n* 26년 급여 : 월 336만원 (※ 연차수당·퇴직금 별도)\n* 근무형태 : 24시간 격일제\n* 휴게시간 : 주간 2시간 야간 4시간\n■ 우대사항\n* 아파트 및 공동주택 관련 업무 경력자 우대\n* 성실하고 책임감 있게 장기근무 가능하신 분\n■ 지원방법\n* 「수성레이크우방아이유쉘 / 기전주임 지원」 을 기재해 주세요.\n■ 채용안내\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n(주)상일종합관리와 함께할 성실하고 책임감 있는 인재를 기다립니다.",
       "payOptions": [
         {
-          "description": "* 26년 급여 : 월 336만원 (※ 연차수당·퇴직금 별도) / 27년 임금 인상 예정",
+          "description": "* 26년 급여 : 월 336만원 (※ 연차수당·퇴직금 별도)",
           "salary": 336,
           "role": ""
         }
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2914,
@@ -153,7 +381,7 @@
       "payOptions": [],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2913,
@@ -162,7 +390,7 @@
       "households": 258,
       "company": "(주)목성엔지니어링",
       "address": "북구 칠성남로 130",
-      "status": "채용중",
+      "status": "마감",
       "salary": 353,
       "salaryLine": "353만원",
       "shift": "미확인",
@@ -179,7 +407,8 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-13T07:58:03.325Z",
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2912,
@@ -205,7 +434,7 @@
       ],
       "selectedRole": "▶채용분야 :기전주임(1명)",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2911,
@@ -232,7 +461,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-10T08:17:41.819Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2910,
@@ -246,9 +475,9 @@
       "salaryLine": "330만원",
       "shift": "미확인",
       "required": "",
-      "experience": "3.자격조건: 아파트 유경험자/배관 용접이나 수리경험 혹은 관련자격증 소지 우대",
+      "experience": "3.자격조건: 지역난방 유경험자/배관 용접이나 수리경험 혹은 관련자격증 소지 우대",
       "workTime": "1.근무조건:24시간 교대근무",
-      "sourceDetails": "기전주임 구인공고\n1.근무조건:24시간 교대근무\n2.급여: 배관설비 자격증 소지 시330만/자격증 없으면 315만원\n3.자격조건: 아파트 유경험자/배관 용접이나 수리경험 혹은 관련자격증 소지 우대\n5.기술력 있으신 분들의 많은지원 바랍니다.\n6.근무는 1월 1일부터 입니다.",
+      "sourceDetails": "기전주임 구인공고\n1.근무조건:24시간 교대근무\n2.급여: 배관설비 자격증 소지 시330만/자격증 없으면 315만원\n3.자격조건: 지역난방 유경험자/배관 용접이나 수리경험 혹은 관련자격증 소지 우대\n5.기술력 있으신 분들의 많은지원 바랍니다.\n6.근무는 1월 1일부터 입니다.",
       "payOptions": [
         {
           "description": "2.급여: 배관설비 자격증 소지 시330만/자격증 없으면 315만원",
@@ -258,7 +487,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2909,
@@ -284,7 +513,7 @@
       ],
       "selectedRole": "1. 채용분야 : 시설주임",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2908,
@@ -310,7 +539,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2907,
@@ -336,7 +565,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2906,
@@ -362,7 +591,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2905,
@@ -388,7 +617,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2902,
@@ -415,7 +644,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-09T04:07:19.484Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2901,
@@ -441,7 +670,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2899,
@@ -467,7 +696,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2898,
@@ -494,7 +723,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-07T01:12:42.047Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2897,
@@ -514,7 +743,7 @@
       "payOptions": [],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2896,
@@ -540,7 +769,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2895,
@@ -566,7 +795,7 @@
       ],
       "selectedRole": "2) 채용분야 : 관리과장",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2894,
@@ -592,7 +821,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2893,
@@ -619,7 +848,7 @@
       "selectedRole": "1. 채용분야 : 시설과장",
       "multiRole": false,
       "lastVerified": "2026-12-09T04:07:19.484Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2892,
@@ -646,7 +875,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-07T01:12:42.047Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2891,
@@ -673,7 +902,7 @@
       "selectedRole": "2. 직책 및 인원 : 시설주임 - 1명",
       "multiRole": false,
       "lastVerified": "2026-12-03T20:11:25.879Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2890,
@@ -700,7 +929,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-12T10:06:52.510Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2889,
@@ -727,7 +956,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-09T04:07:19.484Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2888,
@@ -753,7 +982,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2887,
@@ -774,7 +1003,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-01T08:58:24.546Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2886,
@@ -801,7 +1030,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-01T08:58:24.546Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2882,
@@ -828,7 +1057,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-11T09:43:44.657Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2881,
@@ -854,7 +1083,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2880,
@@ -880,7 +1109,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2879,
@@ -907,7 +1136,7 @@
       "selectedRole": "▶ 채용분야 : 설비계장(1명)",
       "multiRole": false,
       "lastVerified": "2026-12-03T20:11:25.879Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2878,
@@ -934,7 +1163,7 @@
       "selectedRole": "2. 직책 및 인원 : 시설주임 - 1명",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2877,
@@ -961,7 +1190,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2876,
@@ -988,7 +1217,7 @@
       "selectedRole": "(이력서 상단 [단지명, 채용분야] 기재 必)",
       "multiRole": false,
       "lastVerified": "2026-12-02T15:38:10.160Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2875,
@@ -1015,7 +1244,7 @@
       "selectedRole": "1. 채용분야 : 기전주임",
       "multiRole": false,
       "lastVerified": "2026-11-26T02:12:30.347Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2874,
@@ -1042,7 +1271,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-08T06:27:29.253Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2873,
@@ -1069,7 +1298,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2871,
@@ -1096,7 +1325,7 @@
       "selectedRole": "채용분야 : 시설주임(1명)",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2870,
@@ -1123,7 +1352,7 @@
       "selectedRole": "1. 채용분야  :  시설책임",
       "multiRole": false,
       "lastVerified": "2026-11-29T00:36:49.461Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2869,
@@ -1160,7 +1389,7 @@
       "selectedRole": "",
       "multiRole": true,
       "lastVerified": "2026-11-25T03:02:42.080Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2868,
@@ -1187,7 +1416,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-07T01:12:42.047Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2867,
@@ -1214,7 +1443,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-26T02:12:30.347Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2866,
@@ -1241,7 +1470,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-27T02:10:52.312Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2863,
@@ -1268,7 +1497,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-27T02:10:52.312Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2862,
@@ -1295,7 +1524,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-24T04:26:03.515Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2860,
@@ -1322,7 +1551,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-26T02:12:30.347Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2859,
@@ -1349,7 +1578,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-25T03:02:42.080Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2858,
@@ -1376,7 +1605,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-24T04:26:03.515Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2857,
@@ -1403,7 +1632,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-26T02:12:30.347Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2856,
@@ -1430,7 +1659,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2855,
@@ -1456,7 +1685,7 @@
       ],
       "selectedRole": "",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2854,
@@ -1482,7 +1711,7 @@
       ],
       "selectedRole": "1. 채용분야 :  시설주임(기전주임)",
       "multiRole": false,
-      "lastVerified": "2026-12-13T07:58:03.325Z"
+      "lastVerified": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2853,
@@ -1509,7 +1738,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-23T00:18:32.387Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2852,
@@ -1541,7 +1770,7 @@
       "selectedRole": "",
       "multiRole": true,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2851,
@@ -1568,7 +1797,7 @@
       "selectedRole": "1. 채용분야 :  설비책임(영선계장)",
       "multiRole": false,
       "lastVerified": "2026-11-24T04:26:03.515Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2850,
@@ -1595,7 +1824,7 @@
       "selectedRole": "1. 채용분야 : 시설주임 (전기1명)",
       "multiRole": false,
       "lastVerified": "2026-11-25T03:02:42.080Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2849,
@@ -1622,7 +1851,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-12-01T08:58:24.546Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2848,
@@ -1649,7 +1878,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-25T03:02:42.080Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2847,
@@ -1676,7 +1905,7 @@
       "selectedRole": "2. 직책 및 인원 : 시설기사 – 00명",
       "multiRole": false,
       "lastVerified": "2026-11-20T01:16:04.323Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2846,
@@ -1697,7 +1926,7 @@
       "selectedRole": "",
       "multiRole": false,
       "lastVerified": "2026-11-30T01:20:36.302Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2845,
@@ -1729,7 +1958,7 @@
       "selectedRole": "",
       "multiRole": true,
       "lastVerified": "2026-11-23T00:18:32.387Z",
-      "statusCheckedAt": "2026-12-13T07:58:03.325Z"
+      "statusCheckedAt": "2026-12-14T08:36:02.030Z"
     },
     {
       "id": 2844,
@@ -1935,7 +2164,7 @@
       "experience": "2) 아파트 경력자 우대",
       "workTime": "3) 24시간 격일제 교대근무\n(09:00 ~ 익일 09:00 까지 /  휴게시간 주간 2.5시간, 야간 2.5시간)",
       "sourceDetails": "강창1차삼산타운\n시설주임 모집합니다.\n1. 아파트명 : 강창1차삼산타운 (721세대)\n2. 직책 및 인원 : 시설기사  1명\n3. 지원조건\n1) 관련 업무 자격증 보유자 우대\n2) 아파트 경력자 우대\n4. 급여 및 근무\n1) 시설기사 월 급여 : 3,433,780원 (기타수당 별도)\n2) 연차, 퇴직금 별도\n3) 24시간 격일제 교대근무\n(09:00 ~ 익일 09:00 까지 /  휴게시간 주간 2.5시간, 야간 2.5시간)\n7. 기타 사항\n2) 허위 사실이 확인될 경우 채용 후라도 무효 처리합니다.\n4) 소방 보조 선임 자격자 우대.\n(주)맨투맨",
-      "lastVerified": "2026-12-13T07:58:03.325Z",
+      "lastVerified": "2026-12-14T08:36:02.030Z",
       "payOptions": [
         {
           "description": "1) 시설기사 월 급여 : 3,433,780원 (기타수당 별도)",
@@ -2185,7 +2414,7 @@
       "experience": "3. 자격요건   : 관련업계 유경험자 우대, 전기보조, 소방보조 선임 가능한 자",
       "url": "https://www.dghma.org/pg/bbs/board.php?bo_table=recruit_new_3&wr_id=2827",
       "status": "채용중",
-      "lastVerified": "2026-12-13T07:58:03.325Z",
+      "lastVerified": "2026-12-14T08:36:02.030Z",
       "sourceDetails": "▣ 범어자이 기전구임 구인(대구 달서구 소재, 아파트 399세대(오피스텔 52세대))\n▶ 기전주임\n1. 채용인원   : 1명\n2. 근무시간   : 격일제 교대근무, 09:00~익일09:00(휴게  주간2시간, 야간3시간)\n3. 자격요건   : 관련업계 유경험자 우대, 전기보조, 소방보조 선임 가능한 자\n4. 월급여     : 337만원 (식대별도 / 연차, 퇴직금 별도)\n※문의사항은 메일로부탁드립니다.\n▶ 기타사항\n채용결정일로부터 14일 이내 반환청구가 가능하며, 별도의 반환요청이\n없는 경우 채용결정일로부터 30일 경과후 자체 폐기함.",
       "payOptions": [
         {
